@@ -9,6 +9,9 @@ After voting, a visitor can see the total votes for each choice on a poll questi
 Poll questions and choices are saved to a database.
 Poll questions are created using the admin interface (no custom interface yet).
 
+## Milestone
+* Application shows a list of active polls and allows voting on each poll.
+
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
 
