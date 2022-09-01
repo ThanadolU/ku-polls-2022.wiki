@@ -4,6 +4,6 @@ Project documentation for the KU Polls web application project.
 
 * [Requirements](https://github.com/ThanadolU/ku-polls.wiki.git)
 
-* [Development Plan]
+* [[Development Plan]]
 
-* [Iteration 1 Plan]
+* [[Iteration 1 Plan]]
