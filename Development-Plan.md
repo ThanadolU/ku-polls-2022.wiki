@@ -1,0 +1,1 @@
+The application development takes 3 weeks. Implementation of application divides into an iteration per week, resulting in 3 iterations.
