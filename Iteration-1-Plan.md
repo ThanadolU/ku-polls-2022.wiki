@@ -27,7 +27,7 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 7. Add CSS styling (Tutorial part 6)
 
 ## Acceptance Criteria
-1. Application runs, displays list of current poll questions.
+1. Application runs and displays a list of current poll questions.
 2. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selection is added to the "vote" count for the selected choice.
 3. After user submits his choice, application shows vote totals for each answer to a question.
 4. Application passes all unit tests.
