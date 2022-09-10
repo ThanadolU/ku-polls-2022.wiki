@@ -38,7 +38,11 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 
 ## Retrospective
 ### What went right?
+following the tutorial step by step.
 
 ### What went wrong?
+I forgot to create an iteration1 branch. 
 
 ### What has been learned?
+I understand what each command does, but the tutorial doesn't explain it in depth.
+So, I think in terms of learning, I didn't learn much.
