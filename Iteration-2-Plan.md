@@ -5,7 +5,7 @@ When the poll has an end date. When the poll ended. it cannot be voted.
 In the Question class, add an end_date attribute that is the ending date for voting.
 * In the Question class, add an end_date attribute.
 * In the Question class, add two methods:
-  * `is_published` returns True if the current date is on or after question’s publication date. Use local date/time, not UTC!
+  * `is_published` returns True if the current date is on or after the question’s publication date. Use local date/time, not UTC!
   * `can_vote` returns True if voting is allowed for this question
   * modify your views code to use these methods instead of directly testing `question.pub_date >= something`.
 * Improve navigation between pages.
@@ -17,6 +17,8 @@ In the Question class, add an end_date attribute that is the ending date for vot
   * Remove the bullets.
 
 # Milestone
+* Each poll has an end date and polls are closed after that date.
+* Admin can modify end date.
 
 # Acceptance Criteria
 * All hyperlinks must not get an error.
