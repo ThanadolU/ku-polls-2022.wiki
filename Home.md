@@ -6,7 +6,7 @@ Project documentation for the KU Polls web application project.
 
 * [[Development Plan]]
 
-Plan
+## Plan
 
 * [[Iteration 1 Plan]]
 
