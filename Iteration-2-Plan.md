@@ -29,4 +29,11 @@ In the Question class, add an end_date attribute that is the ending date for vot
 * When the poll is not available user can't vote.
 
 # Retrospective
-To be added
+## What went right?
+The program has features that I want and merged successfully into the main branch.
+
+## What went wrong?
+While doing this work, I think I do not understand Django syntax clearly. This made the coding process take longer than expected.
+
+## What I learned?
+I learned how to redirect to other pages.
