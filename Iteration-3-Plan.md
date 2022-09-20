@@ -18,8 +18,8 @@ Add user authentication and allow each user only 1 vote per poll.
 
 # Retrospective
 ## What went right?
-   To be added
+   The program has features that I want and merged successfully into the main branch.
 ## What went wrong?
-   To be added
+   Doing the checked radio button make the coding process take longer than I expected.
 ## What I learned?
-   To be added
+   I learned how to make the radio button stay at a choice that the user voted on last time (checked).
