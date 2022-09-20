@@ -9,6 +9,7 @@ Add user authentication and allow each user only 1 vote per poll.
 # Milestone
 * User can log in and log out.
 * 1 user can vote for only 1 choice per account.
+* Completing iteration three with a deployable application.
 
 # Acceptance Criteria
 * All unit tests pass.
