@@ -17,4 +17,9 @@
 # Acceptance Criteria
   Other people can install and run the application on another device.
 # Retrospective
-  To be added
+## What went right?
+   I can merge this iteration successfully to the main branch.
+## What went wrong?
+   Clean-up code with flake8 makes the process take longer than I think.
+## What I learned?
+   I learned how to create data fixtures, and create a virtual environment.
