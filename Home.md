@@ -12,4 +12,4 @@ Project documentation for the KU Polls web application project.
 
 * [[Iteration 3 Plan]]
 
-* [[Iteration 4 plan]]
+* [[Iteration 4 Plan]]
